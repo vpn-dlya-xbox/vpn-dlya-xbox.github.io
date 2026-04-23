@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a0a"/>
+      <stop offset="100%" stop-color="#040d04"/>
+    </linearGradient>
+    <linearGradient id="xbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#107C10"/>
+      <stop offset="100%" stop-color="#1a9e1a"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#52B043"/>
+      <stop offset="100%" stop-color="#00E5BE"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- Xbox circle -->
+  <circle cx="16" cy="14" r="11" fill="url(#xbg)" opacity="0.18"/>
+  <circle cx="16" cy="14" r="11" stroke="#107C10" stroke-width="1.2" fill="none" opacity="0.6"/>
+  <!-- Xbox X letter -->
+  <text x="16" y="19" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="13" font-weight="900" fill="white" filter="url(#glow)" opacity="0.95">X</text>
+  <!-- VPN shield mini -->
+  <path d="M22 20 L19 21.2 L19 23.5 Q22 26 25 23.5 L25 21.2 Z" fill="url(#shield)" opacity="0.9"/>
+  <path d="M21 22.5 L21.8 23.3 L23.5 21.5" stroke="white" stroke-width="0.7" stroke-linecap="round" fill="none"/>
+  <!-- Green dot - VPN on indicator -->
+  <circle cx="8" cy="26" r="2" fill="#52B043" filter="url(#glow)"/>
+  <circle cx="8" cy="26" r="1" fill="white" opacity="0.9"/>
+</svg>
